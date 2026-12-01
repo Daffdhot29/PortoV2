@@ -55,6 +55,11 @@ button, input, textarea { font: inherit; }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 48px; }
 .section-heading h2 { font-size: 53px; line-height: 1.12; letter-spacing: -1.8px; margin-top: 20px; }
 .section-heading > p { max-width: 280px; color: var(--muted); font-size: 16px; line-height: 1.5; margin-bottom: 5px; }
+.project-filters { display: flex; flex-wrap: wrap; gap: 8px 24px; border-bottom: 1px solid var(--line); margin-bottom: 40px; }
+.project-filters button { min-height: 44px; padding: 8px 0; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--muted); font-size: 14px; cursor: pointer; touch-action: manipulation; transition: color 180ms ease, border-color 180ms ease; }
+.project-filters button:hover { color: var(--accent-ink); }
+.project-filters button[aria-pressed="true"] { color: var(--accent-ink); border-bottom-color: var(--accent-ink); }
+.project-filters button:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; border-radius: 2px; }
 .featured-heading { display: flex; align-items: baseline; gap: 28px; margin-bottom: 22px; }
 .featured-heading h3 { font-size: 37px; line-height: 1.2; letter-spacing: -1px; }
 .featured-heading > p { color: var(--muted); font-size: 16px; }
@@ -84,9 +89,12 @@ details[open] > summary .disclosure-mark::after { transform: rotate(0); }
 .project-links svg { width: 16px; height: 16px; }
 .pending-link { font-size: 11px; color: var(--muted); }
 .supporting-projects { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 64px; }
+.supporting-projects.supporting-projects-filtered { margin-top: 0; }
 .project-index { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 17px; }
 .project-preview { min-height: 300px; padding: 26px 30px 20px; border: 1px solid var(--line); border-radius: 2px; display: flex; flex-direction: column; background: #eae5db; }
 .project-preview-telco { background: #e5e6df; }
+.project-preview-screenshot { position: relative; height: 300px; padding: 0; overflow: hidden; }
+.project-preview-screenshot img { object-fit: contain; }
 .preview-topline { display: flex; justify-content: space-between; align-items: center; gap: 15px; font-size: 10px; font-weight: 500; color: var(--muted); letter-spacing: .8px; text-transform: uppercase; }
 .preview-topline > span:last-child { font-size: 22px; text-transform: none; letter-spacing: -1px; }
 .preview-title { font-family: var(--editorial); font-style: italic; font-size: clamp(30px, 3vw, 43px); line-height: 1.05; margin: 28px 0 30px; }
@@ -96,6 +104,7 @@ details[open] > summary .disclosure-mark::after { transform: rotate(0); }
 .project-title-group { margin-top: 30px; }
 .project-title-group h3 { font-size: 34px; letter-spacing: -.8px; line-height: 1.15; }
 .original-title { font-size: 11px; color: var(--muted); margin-top: 7px; }
+.project-role { font-size: 14px; color: var(--muted); margin-top: 9px; }
 .project-description { margin-top: 18px; font-size: 16px; color: var(--muted); line-height: 1.65; min-height: 106px; }
 .project-stack { font-size: 11px; color: var(--muted); line-height: 1.8; letter-spacing: .15px; margin-top: 18px; min-height: 39px; }
 .supporting-project .project-details { margin-top: 22px; }
@@ -216,6 +225,7 @@ details[open] > summary .disclosure-mark::after { transform: rotate(0); }
   .supporting-project + .supporting-project { margin-top: 64px; }
   .project-index { font-size: 9px; letter-spacing: .7px; }
   .project-preview { min-height: 274px; padding: 22px 22px 18px; }
+  .project-preview-screenshot { height: 274px; padding: 0; }
   .preview-topline { font-size: 8px; letter-spacing: .6px; }
   .preview-topline > span:last-child { font-size: 20px; }
   .preview-title { font-size: 34px; margin-block: 28px; }

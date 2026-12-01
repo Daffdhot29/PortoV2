@@ -10,7 +10,7 @@ const newsreader = localFont({
 });
 export const metadata: Metadata = {
   title: "Muhammad Daffa Yunus — AI, Data & Web",
-  description: "Muhammad Daffa Yunus's portfolio. Explore MarketLens, TranslateByDeff, and Telco Churn, alongside experience in AI, data, and web application development.",
+  description: "Muhammad Daffa Yunus's portfolio. Explore MarketLens, VelaPal, Sakala MRV, TranslateByDeff, and Telco Churn across AI, machine learning, and software development.",
   openGraph: { title: "Muhammad Daffa Yunus — AI, Data & Web", description: "Projects, code, data, and experiments.", type: "website", locale: "en_US" },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

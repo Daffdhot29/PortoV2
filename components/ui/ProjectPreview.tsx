@@ -1,6 +1,18 @@
-type ProjectPreviewProps = { variant: "translation" | "telco" };
+import Image from "next/image";
 
-export default function ProjectPreview({ variant }: ProjectPreviewProps) {
+type ProjectPreviewProps =
+  | { image: { src: string; alt: string }; variant?: never }
+  | { variant: "translation" | "telco"; image?: never };
+
+export default function ProjectPreview({ variant, image }: ProjectPreviewProps) {
+  if (image) {
+    return (
+      <figure className="project-preview project-preview-screenshot">
+        <Image src={image.src} alt={image.alt} fill sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1248px) calc((100vw - 80px) / 2), 576px" />
+      </figure>
+    );
+  }
+
   const translation = variant === "translation";
   return (
     <figure className={`project-preview project-preview-${variant}`}>

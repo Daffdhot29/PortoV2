@@ -21,14 +21,17 @@ Paket ini berisi source, foto, CV, font, dan video. Folder dependency, hasil bui
 ## Konten
 
 - Hero → nama, deskripsi, tautan Projects dan Contact.
-- Projects → **3 proyek**: MarketLens, TranslateByDeff, dan Telco Churn.
+- Projects → **5 proyek**: MarketLens, VelaPal, Sakala MRV, TranslateByDeff, dan Telco Churn.
+- Filter **All Projects**, **AI / ML**, dan **Software Development** mendukung beberapa kategori tanpa menggandakan kartu. VelaPal masuk kedua kategori; MarketLens dan Sakala MRV masuk Software Development; TranslateByDeff dan Telco Churn masuk AI / ML.
 - Nama asli TranslateMachineByDeff dan TelcoSense tetap ditampilkan; deskripsi, teknologi, dan URL demo keduanya berasal dari source lama.
 - About → profil, foto, pendidikan, mata kuliah, pengalaman, bidang fokus, keahlian, dan pencapaian. Panel rincian dapat dibuka tanpa JavaScript tambahan.
 - Contact → email, GitHub, LinkedIn, dan unduhan CV dari data asli.
 
 `data/profile.ts` memuat data profil dan kontak. `data/projects.ts` memuat proyek, termasuk lokasi video dan poster. `data/experiences.ts`, `data/skills.ts`, dan `data/achievements.ts` mempertahankan data asli.
 
-Kontribusi pribadi, status pengembangan, repository proyek, dan stack MarketLens yang tidak tersedia ditandai placeholder. Isi berdasarkan informasi yang sudah dikonfirmasi. Pratinjau dua proyek lainnya adalah ilustrasi alur model, bukan screenshot aplikasi.
+Stack dan tautan repository yang belum dikonfirmasi tidak ditambahkan. Peran dan kontribusi VelaPal serta Sakala MRV mengikuti informasi yang diberikan. Pratinjau TranslateByDeff dan Telco Churn mempertahankan ilustrasi alur model yang sudah ada, bukan screenshot aplikasi.
+
+`public/images/projects/velapal-screenshot.png` adalah screenshot asli halaman publik https://vela-pal-fe.vercel.app/, diambil melalui layanan screenshot Thum.io pada 1 Desember 2026 (gambar 1200 × 750). `sakala-complaint-dashboard.png` menggunakan aset lokal Sakala MRV yang sudah tersedia. Kedua screenshot ditampilkan utuh tanpa mengubah desainnya; tidak ada layanan screenshot yang dipanggil saat portfolio dibuka.
 
 ## Video MarketLens
 
